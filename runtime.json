@@ -1,0 +1,82 @@
+{
+ "source": "F1 = forge3d-4@646cfce6 + 2 lineages through step 3 + sheet4 pick + steps 9-12 cut + per-lineage gate notes (steps 4-8) + no stand-up + uneven-scale guard; dev 24 of round 6 (round_7t1/f1_split.json)",
+ "module": "main",
+ "renderer": "http://127.0.0.1:8005",
+ "renderer_container": "claude-research-podrenderer-9fd95d9616cc",
+ "renderer_source_commit": "9fd95d9616cccfe93e8a5b89a6b47e54279e6501",
+ "renderer_env": {
+  "RENDER_POOL_SIZE": 1,
+  "VALIDATION_POOL_SIZE": 1,
+  "RENDER_TIMEOUT_MS": 30000,
+  "FINAL_RENDER_TIMEOUT_MS": 150000,
+  "VALIDATION_TIMEOUT_MS": 5000,
+  "LD_PRELOAD": "/opt/witness-affinity/libwitness-affinity.so",
+  "chromium": "155.0.8059.79-1~deb12u1",
+  "SwiftShader ThreadCount": 2
+ },
+ "workers": 16,
+ "model_slots": {
+  "gpt-6.1-sol": 48,
+  "gpt-6-astra": 24
+ },
+ "render_slots": 1,
+ "accounts": [
+  "~/.codex-2",
+  "~/.codex-1",
+  "~/.codex"
+ ],
+ "account_tiers": [
+  [
+   "~/.codex-2"
+  ],
+  [
+   "~/.codex-1"
+  ],
+  [
+   "~/.codex"
+  ]
+ ],
+ "account_policy": "user 2026-11-17: codex-2 first, then codex-1, then the Pro login (codex) only while both Plus logins are limited",
+ "budget": {
+  "credits": 5000000,
+  "calls": 60
+ },
+ "seed_round": 6,
+ "python": "/home/umltk123321/workspace/17_new/live_runs/.venv-live/bin/python",
+ "pip": {
+  "404-witness-client": "0.2.18",
+  "404-renderer-client": "0.1.5",
+  "openai": "3.29.0",
+  "numpy": "2.5.4"
+ },
+ "witness_shim": "claude_research/tools/local_witness.py (copy frozen here)",
+ "stop_file": "STOP_r7f1",
+ "renderer_image": "claude-research-podrenderer:9fd95d9616cc built from 404-gen-subnet@9fd95d9616cc witness-server/worker/Dockerfile.pods --target renderer-runtime (Dockerfile.pods.local2cpu: affinity self-test skipped, needs >=3 CPUs)",
+ "renderer_note": "Same launch as witness_pod.renderer.render_service(). Differences from the production Pod: 2 host CPUs (Pod: RunPod cpu3c 4 vCPU), so renders are slower here -> timeouts are conservative.",
+ "stems": [
+  "0009a5d881ac5d977607b247a169f81a98cb5eb6fb06f7af7ed46599a0845bc7",
+  "012dd9be366eeece01f25a3958e36ae19f9c296669468081d34909a4f778fa21",
+  "03dae36881570e91cdbc690ec60130e4fb361c843f6f777352edcee5027ceefb",
+  "0595932bbb1b6f5d09bf351b410826c37505239f061eba8c84422656c96d2ad3",
+  "122498a666f9066a96b904b6c88d5dc7a141fe19c6fcf48bc443a4dab576d8c2",
+  "1241ff4525ea6761c6b64fd64c3681dbed5632f229ca8ff8108fb963e2d8d2f4",
+  "1bde19acbd84bcac64f25538d6dcaaa1355517ee46f0c71d708801626430455b",
+  "1bf6a1d9b5507189d9f8cd6a3c7e3be2d4da4f9f550ba82acc061c43da9c9734",
+  "1ce19c811d591de964985d6032ac3272485c93c3e0cb04228741b8f862faf9db",
+  "1fcdaaca687b72abd59ee67a8d484b86d247f3bbba6ee5082610ed561553e255",
+  "204b15d194f220b8776b5d8d219fbcd2f795a0a1233a33e8fd43df7b33e7b5f8",
+  "2178915eb7659445b151f455b1f265fae49537f12d78047c1868f9493125a57f",
+  "27d08b7d6c996d3f0384ad089f88542758f2fc48cd607a2b518099aea0837dbb",
+  "2881b0918b36035b1b41c60ab14dfe25a447328f2e88cee52e66b3b2902e59ee",
+  "2cc5af8a16063c9d830b9f0b45bd361551df4b7f5f68377cfa1202257c681ad4",
+  "2cf8e0ebadff7fa7c74ba3dc9f1d948443482095635afc5ce1ae514109835d72",
+  "2e5a0b601ade0f95fedbedfcef1f3fb867acb946b0eef0eb937c766e1483e325",
+  "2f1663e494ca7c350eb03b2a1791eba9fadd7ab18f8db69317a3266fbdc73e30",
+  "3687e853a5decaeb24b1509f3770fec9acb7e75e9af333377ef6c9f9785adb79",
+  "38a4827199d88187c1aa96f78169a473025897fe484e8e0dcca2a77085309ef3",
+  "3a04ad9adf722006a372cc6f577f7fef3722cd9ea946469baee548549c872ec0",
+  "45999452947643d195423ca53bc0b9f667590046f043118603df99b1d85617f4",
+  "49d81010fb2932243c83fa587569a06922fa48a291038a94eb9bc7ee42647058",
+  "4ef9ab699540f534e8663a7fd150f6b70c92448446b62a74db17edea13bfb94b"
+ ]
+}
